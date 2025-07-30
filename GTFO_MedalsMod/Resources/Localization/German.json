@@ -1,0 +1,523 @@
+﻿{
+  "generic": {
+    "BestTime": "Schnellste Zeit",
+    "PB": "PB",
+    "SpeedrunMedalsText": "Speedrun Medaillen",
+    "Champion": "Champion",
+    "Gold": "Gold",
+    "Silver": "Silber",
+    "Bronze": "Bronze",
+    "NoMedal": "Keine Medaille",
+    "Hints": "Hinweise",
+    "AllHints": "Alle Hinweise",
+    "NoHints": "Keine Hinweise",
+    "ClickAgainToShowHints": "Klicke erneut um Hinweise anzusehen.",
+    "NoHintsAvailable": "Keine Hinweise verfügbar für dieses Level."
+  },
+  "hints": {
+    "T": {
+      "Champion": "Sprint durch das \"Fenster\" nach der zweiten Checkpoint tür indem ihr entweder durchschleicht oder euch durchschüttelt",
+      "Gold": "Versucht Gegner nur im vorbeilaufen zu töten bis ihr an der zweiten Checkpointtür angekommen seit. (Versucht mindestens 2 zu töten bis dahin)",
+      "Silver": "Holt euch die Munition nachdem ihr den Audiotrigger an der Sicherheitstür für den Alarm gestartet habt",
+      "Bronze": null
+    },
+    "R1A1": {
+      "Champion": "\"Project Foresight\" kann genutzt werden um in der Lobby zu resetten für den genauen HSU spawn",
+      "Gold": "Die Gamelogs können genutzt werden um herauszufinden wo der Schlüssen und die HSU genau zu finden sind",
+      "Silver": null,
+      "Bronze": "Geht in der Schlüssel und der HSU Zone sofort zum Terminal und pinged nach ihnen"
+    },
+    "R1B1": {
+      "Champion": "Das Tool \"Wardenmapper\" kann genutzt werden um zu sehen in welchen Boxen die IDs auftauchen. Außerdem geht nur in 4 Zonen für die IDs (39/41/43/44)",
+      "Gold": "Teilt euch auf sobald alle nötigen Teamscans beendet sind",
+      "Silver": "Ihr müsst maximal nur in 5 Zonen (abseits von Zone 38). Mindestens 4",
+      "Bronze": null
+    },
+    "R1B2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R1C1": {
+      "Champion": "Habt eine Person am Reaktorterminal, bereit den Code für jede Welle sofort einzugeben",
+      "Gold": "Habt Spieler auf dem Extraktionscan bevor der Reaktor beendet ist",
+      "Silver": "Lauft zum Reaktor und lootet auf dem weg dahin so wenig wie möglich",
+      "Bronze": null
+    },
+    "R1C2": {
+      "Champion": "Lauft durch die ersten 2 Zonen und startet den Alarm zu Zone 93 sofort",
+      "Gold": "Die Alarme der Zonen 98 und 99 gleichzeitig zu machen ist einfacher und schneller",
+      "Silver": "Teilt euch auf für die PDs der Zonen 94 und 96",
+      "Bronze": null
+    },
+    "R1D1": {
+      "Champion": null,
+      "Gold": "Sendet 1 oder 2 Spieler zurück zum Extraktionscan nach dem Teamscan der Reaktor Abschaltung",
+      "Silver": "Ihr müsst nicht zu den Seitenzonen für Ressourcen",
+      "Bronze": null
+    },
+    "R2A1": {
+      "Champion": null,
+      "Gold": "Öffnet die Sicherheitstüren für die Beiden Cargos wenn möglich zur selben Zeit",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2B1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2B2": {
+      "Champion": "Steckt die letzte Batterie in ihren Generator während ihr den letzten Alarm macht",
+      "Gold": "Ihr könnt Batterie 3 (und 2) während des ersten Alarms in die Generatoren stecken",
+      "Silver": "Geht durch den linken Raum in der Anfangszone mit euren Battieren damit ihr sehen könnt welchen Generator ihr benötigt und die Gegner dort ohne Probleme abschießen könnt.",
+      "Bronze": null
+    },
+    "R2B3": {
+      "Champion": null,
+      "Gold": "Sendet Spieler zum Extraktionscan bevor der letzte Uplink beendet ist",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2B4": {
+      "Champion": "Bewegt die Fog Turbine während der Alarme",
+      "Gold": null,
+      "Silver": "Der Schlüssel ist immer im gleichen Raum und die benötigte Fog Turbine immer im letzten Raum der Zone",
+      "Bronze": null
+    },
+    "R2C1": {
+      "Champion": "Mit dem ersten Uplink kann der erste Alarm beendet werden, mit dem zweiten der zweite Alarm",
+      "Gold": "Sendet Spieler zum Extraktionsscan bevor der letzte Uplink beendet ist",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2C2": {
+      "Champion": null,
+      "Gold": "Teilt euch für die IDs nach dem zweiten alarm auf wenn die meisten Gegner tot sind",
+      "Silver": "Vermeidet Versuche in denen ihr in Zone 116 müsst (wenn diese Zone 2 oder mehr IDs hat)",
+      "Bronze": null
+    },
+    "R2D1": {
+      "Champion": "2 Spieler sollten zum Extraktionsscan laufen bevor der letzte (einzelne) Rote Scan des Generator Cluster Alarms auftaucht",
+      "Gold": "Teilt euch für Batterien und den Farbschlüssel nach dem dritten Alarm und den beiden Blood Doors auf",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2D2": {
+      "Champion": "Wenn der Schlüssel in Zone 200 ist! Die Sicherheitstür der Zone lässt sich zur Aufwärmzeit der achten Reaktorwelle öffnen. So könnt ihr den Alarm für Code 8 sehr früh starten",
+      "Gold": "Gibt die Codewörter so schnell in das Reaktorterminal wie möglich",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2E1": {
+      "Champion": null,
+      "Gold": "Foam auf Leitern oder Hel auto sentries unten an Leitern können die Surge-Alarme deutlich leichter machen",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3A1": {
+      "Champion": "Bewegt die Neonate während der Alarme",
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3A2": {
+      "Champion": null,
+      "Gold": "Öffnet alle Blood Doors und jeder Spieler holt je eine Batterie zur gleichen Zeit",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3A3": {
+      "Champion": "Jemand sollte beim Reaktorterminal bereitstehen um sofort die Codewörter einzugeben",
+      "Gold": "Habt Spieler auf dem Extraktionscan bevor der Reaktor beendet ist",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3B1": {
+      "Champion": "Schickt Spieler zum Extraktionscan bevor der letzte Uplink beendet wird",
+      "Gold": "Das beenden eines Uplinks kann Alarm Gegnerwellen ausschalten (Hier sogar von 2 Alarmen)",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3B2": {
+      "Champion": "Bewegt die Neonate während die Batterien geholt und bewegt werden",
+      "Gold": "Der Klasse 5 Alarm ist langfristig schneller",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3C1": {
+      "Champion": null,
+      "Gold": "Zone 11 für Schlüssel und Zone 20 für HSU sind besser",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3D1": {
+      "Champion": null,
+      "Gold": "Tötet die gegner in der Charge Zone aggressiv mit Waffen oder rennt durch die Zone",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4A1": {
+      "Champion": null,
+      "Gold": "2 Spieler rennen zurück zum Extraktionsscan (und holen fehlende HDDs) nach dem Teamscan des dritten Alarms. 2 Spieler holen HDDs in der Zone 35",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4A2": {
+      "Champion": "Teilt euch auf um beide Alarme gleichzeitig zu machen nach den Teamscans und holt beide Cryos zur selben Zeit",
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4A3": {
+      "Champion": null,
+      "Gold": "Öffnet und sichert einen Weg für die Person die den ersten Bulkhead Key holt",
+      "Silver": "Der Zweite Bulkhead Key ist immer im gleichen Schrank",
+      "Bronze": null
+    },
+    "R4B1": {
+      "Champion": null,
+      "Gold": "Eine Person sollte die Batterie in der Schlüssel-Zone in den Generator tun während der Rest weiter durch die Hauptzone voranschreitet",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4B2": {
+      "Champion": null,
+      "Gold": "Teilt euch während des letzten Alarms auf um jeweils 2 Battieren zu suchen",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4B3": {
+      "Champion": "Ihr könnt einen Uplink während eines Alarms beenden",
+      "Gold": "Ihr könnt die Farbschlüssel während der Uplinks suchen",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4C1": {
+      "Champion": "Holt und bewegt die Datasphere während des letzten Alarms",
+      "Gold": "Bewegt die Datasphere und Battiere während der Bulkheadkey geholt wird",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4C2": {
+      "Champion": null,
+      "Gold": "Teilt euch auf sobald alle nötigen Teamscans beendet sind",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4C3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4D1": {
+      "Champion": null,
+      "Gold": "Sendet eine Person zum Reaktor und eine person zum Extraktionsscan bevor ihr in die letzte Zone geht für den Reaktor Code",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4D2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4E1": {
+      "Champion": "Mit Foam auf der leiter nach dem zweiten S-Alarm können Tanks davon abgehalten werden zu spawnen. (Schaut nach in Speedrun Videos)",
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5A1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5A2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5A3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": "Erratet das letzte Passwort mit 50% der Buchstaben",
+      "Bronze": null
+    },
+    "R5B1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5B2": {
+      "Champion": null,
+      "Gold": "Teilt euch auf sobald alle nötigen Teamscans beendet sind",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5B3": {
+      "Champion": null,
+      "Gold": "Bewegt das Hisec-Cargo während der Alarme und der Schlüsselsuche",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5B4": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5C1": {
+      "Champion": "In der rechten Zone des ersten Uplinks könnt ihr die Gegner dazu zwingen in Raum F zu spawnen. Dies erleichtert es die Gegner mit Foam abzuhalten (und währenddessen die Batterie zu bewegen)",
+      "Gold": null,
+      "Silver": "Benutzt C-Foam auf der Leiter im spawn um die Gegner des ersten Alarms abzuhalten (mindestens 80% Foam)",
+      "Bronze": null
+    },
+    "R5C2": {
+      "Champion": null,
+      "Gold": "Teilt euch nach dem letzten nötigen Teamscan auf um alle Batterien zu holen.",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5C3": {
+      "Champion": "Sendet jemanden zum Extraktionscan bevor der zweite Uplink beendet ist",
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5D1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5D2": {
+      "Champion": "Beendet die dritte Reaktor-Welle in ein oder zwei Versuchen indem ihr eine Person zu der Sicherheitstür schickt bevor die Aufwärmphase der dritten Welle beginnt.",
+      "Gold": "Tötet die Gegner der Respawn-Zone und des ersten Alarms durch foamen des Alarms und mit 3 Minen. Beendet die zweite Reaktor-Welle im ersten Versuch",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5E1": {
+      "Champion": "Teilt euch nach dem Teamscan der Tank-Zone auf um die Batterie zu holen und die Tank-Zone zu töten",
+      "Gold": null,
+      "Silver": "Die erste Batterie kann für den letzten Generator genutzt werden im Level (Cell Skip)",
+      "Bronze": null
+    },
+    "R6A1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6AX": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6B1": {
+      "Champion": null,
+      "Gold": "Bewegt den MWP während die Batterie und der Schlüssel geholt und bewegt werden",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6B2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6BX": {
+      "Champion": null,
+      "Gold": "Erratet die Passwörter mit jeweils nur 50% der Buchstaben",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6C1": {
+      "Champion": "Startet die Leisen Scans in der Scout-Zone so schnell wie möglich",
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6C2": {
+      "Champion": null,
+      "Gold": "Bewegt die Batterien während und nach den Alarm-Sequenzen",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6C3": {
+      "Champion": null,
+      "Gold": "Zerstört die Türen auf dem Weg zum Extraktionsscan mit Hämmern",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6CX": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6D1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": "Ihr könnt den Reaktor überspringen und direkt in den Nebel für den Alarm zum Teleporter",
+      "Bronze": null
+    },
+    "R6D2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6D3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6D4": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7A1": {
+      "Champion": null,
+      "Gold": "Bewegt die Neonate während der Alarm-Sequenzen",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7B1": {
+      "Champion": null,
+      "Gold": "Bewegt die Neonate während der Alarm-Sequenzen",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7B2": {
+      "Champion": null,
+      "Gold": "Ihr könnt während der Uplinks die Gegner Spawns blockieren und einen weg zur nächsten Tür freiräumen",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7B3": {
+      "Champion": "Ihr könnt die große Tür in der zweit letzten Zone verminen um die aufgeweckten Gegner hinter euch zu töten",
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7C1": {
+      "Champion": "Öffnet Zone 14 und 17 für Glps zur selben zeit",
+      "Gold": "Führt den ersten S-Scan durch ohne den Nebel zu senken (Der Alarm kann mit 5 Shootern keine weiteren Gegner spawnen)",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7C2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7C3": {
+      "Champion": "Rennt durch die Blood Door und benutzt eine Mine an der großen Tür in der Zone",
+      "Gold": "Startet und beendet den Uplink so schnell wie möglich",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7D1": {
+      "Champion": null,
+      "Gold": "Der Charger S-Scan und Klasse 10 Alarm können mit dem \"Deactivate Alarms\" Befehl ausgeschalten werden",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7D2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7E1": {
+      "Champion": "Der Teleport in die andere Dimension kann vermieden werden indem der Raumscan nicht beendet wird. (Brazil Skip - Achtung - Sehr Schwierig)",
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8A1": {
+      "Champion": null,
+      "Gold": "Ihr könnt den Matterwaveprojector zur Abgabebox teleportieren indem ihr ihn an die dort wartende Person in der anderen Dimension übergibt.",
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8A2": {
+      "Champion": "Die Nightmare-Scouts im letzten Raum müssen nicht getötet werden",
+      "Gold": "Ihr könnt nach dem letzten Teamscan sterben um das Level zu beenden",
+      "Silver": "Das Sekundär-Ziel ist schneller als das Hauptziel",
+      "Bronze": null
+    },
+    "R8B1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8B2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": "Das Hauptziel ist schneller",
+      "Bronze": null
+    },
+    "R8B3": {
+      "Champion": "Schickt Spieler zum Extraktionsscan bevor der letzte Uplink beendet ist",
+      "Gold": "Ihr könnt das Passwort des Uplinks erraten mit der hälfte der Buchstaben. (Und den Uplink-Alarm ausschalten mit dem \"Deactivate Alarms\" Befehl)",
+      "Silver": "Am Anfang könnt ihr direkt nach rechts und den Alarm im Nebel machen",
+      "Bronze": null
+    },
+    "R8B4": {
+      "Champion": "Ihr könnt der unsichtbaren Auslöser-Box im zweiten T-Scan ausweichen und so keine Flyers, Snatcher oder Hybrids bekämpfen müssen. (Es ist auf der ersten Treppenstufe wo der Scan sich bewegt und jemand muss auf der anderen Seite warten)",
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8C1": {
+      "Champion": "Die zweite Zone hat zu Beginn eine Tür die Gegner nicht passieren lässt. Es ist also nicht gefährlich zu Beginn Scouts aufzuwecken.",
+      "Gold": "Computerterminals sind immer die gleichen in den \"Overload\"-Zonen für den Versuch",
+      "Silver": "Das \"Overload\"-Ziel kann schneller sein",
+      "Bronze": null
+    },
+    "R8C2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8D1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8D2": {
+      "Champion": null,
+      "Gold": "Wenn ihr alle 3 Computerterminals während der Wartesequenz früher im Level absolviert, wird der T-Scan des Doppel-Alarms die anschließende Sicherheitstür öffnen",
+      "Silver": "Ihr könnt die Blood-Door am Anfang des Levels mit Melee-Waffen töten und so schnell den Klasse-12 Alarm zu einem Klasse-4 Alarm machen",
+      "Bronze": null
+    },
+    "R8E1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": "Ihr könnt 90 Sekunden nach dem letzten Teamscan sterben für das absolvieren des Levels",
+      "Bronze": null
+    },
+    "R8E2": {
+      "Champion": "Ihr könnt während der Reaktor Wellen, Alarme fortschreiten",
+      "Gold": null,
+      "Silver": "Der erste Corrupted Scan in der ersten Reaktor Code Zone kann genutzt werden um den zweiten Klasse 6 Alarm zu deaktivieren",
+      "Bronze": "git gud (do not translate this)"
+    }
+  }
+}

@@ -1,0 +1,523 @@
+{
+  "generic": {
+    "BestTime": "Best Time",
+    "PB": "PB",
+    "SpeedrunMedalsText": "Speedrun Medals",
+    "Champion": "Champion",
+    "Gold": "Gold",
+    "Silver": "Silver",
+    "Bronze": "Bronze",
+    "NoMedal": "No Medal",
+    "Hints": "Hints",
+    "AllHints": "All Hints",
+    "NoHints": "No Hints",
+    "ClickAgainToShowHints": "Click again to show hints.",
+    "NoHintsAvailable": "No hints available for this level."
+  },
+  "hints": {
+    "T": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R1A1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R1B1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R1B2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R1C1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R1C2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R1D1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2A1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2B1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2B2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2B3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2B4": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2C1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2C2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2D1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2D2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R2E1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3A1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3A2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3A3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3B1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3B2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3C1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R3D1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4A1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4A2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4A3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4B1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4B2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4B3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4C1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4C2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4C3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4D1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4D2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R4E1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5A1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5A2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5A3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5B1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5B2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5B3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5B4": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5C1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5C2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5C3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5D1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5D2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R5E1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6A1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6AX": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6B1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6B2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6BX": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6C1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6C2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6C3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6CX": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6D1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6D2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6D3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R6D4": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7A1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7B1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7B2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7B3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7C1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7C2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7C3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7D1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7D2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R7E1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8A1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8A2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8B1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8B2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8B3": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8B4": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8C1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8C2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8D1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8D2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8E1": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    },
+    "R8E2": {
+      "Champion": null,
+      "Gold": null,
+      "Silver": null,
+      "Bronze": null
+    }
+  }
+}

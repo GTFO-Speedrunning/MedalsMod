@@ -1,0 +1,6 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2290824536	PlaySilver			\Default Work Unit\PlaySilver	
+	2419643946	PlayChampion			\Default Work Unit\PlayChampion	
+	2436356121	PlayGold			\Default Work Unit\PlayGold	
+	3716433139	PlayBronze			\Default Work Unit\PlayBronze	
+

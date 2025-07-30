@@ -1,0 +1,92 @@
+﻿using System;
+using System.Text.Json.Serialization;
+
+namespace MedalsMod.Data;
+
+
+internal record Time
+{
+    internal static Time Zero => new Time();
+
+    [JsonIgnore]
+    public ulong TotalSeconds => stamp / 1000;
+    
+    [JsonInclude]
+    public ulong stamp;
+
+    public Time()
+    {
+        stamp = 0;
+    }
+
+    public Time(ulong stamp)
+    {
+        this.stamp = stamp;
+    }
+    
+    public Time(DateTime timestamp1, DateTime timestamp2)
+    {
+        stamp = (ulong)(timestamp2 - timestamp1).TotalMilliseconds;
+    }
+    
+    public Time(ulong minutes, ulong seconds)
+    {
+        stamp = (minutes * 60 + seconds) * 1000;
+    }
+
+    public string GetStringWithMilliseconds()
+    {
+        var minutes = stamp / 60000;
+        var seconds = stamp % 60000 / 1000;
+        var milliseconds = stamp % 1000;
+
+        return minutes.ToString("D2") + ":" + seconds.ToString("D2") + "." + milliseconds.ToString("D3");
+    }
+
+    [Obsolete("Use `ToString` instead.")]
+    public string GetString()
+    {
+        return ToString();
+    }
+
+    public override string ToString()
+    {
+        var minutes = stamp / 60000;
+        var seconds = stamp % 60000 / 1000;
+
+        return minutes.ToString("D2") + ":" + seconds.ToString("D2");
+    }
+
+    /// <summary>
+    /// This method is <b><i>lenient</i></b>, a time of <c>10:00.999</c> beats a time of <c>10:00</c> flat. <br/>
+    /// (One second is added)
+    /// </summary>
+    /// <param name="other">Time to compare against</param>
+    /// <returns>If this Time is beaten by the <paramref name="other"/> <b><i>leniently</i></b></returns>
+    public bool IsBeatenBy(Time other)
+    {
+        return other.stamp < stamp + 1000;
+    }
+
+    public static bool operator <(Time left, Time right)
+    {
+        return left.stamp < right.stamp;
+    }
+
+    public static bool operator >(Time left, Time right)
+    {
+        return left.stamp > right.stamp;
+    }
+
+    public static Time operator +(Time left, Time right)
+    {
+        return new(left.stamp + right.stamp);
+    }
+    
+    public static Time operator -(Time left, Time right)
+    {
+        if (right > left)
+            return Zero;
+        return new(left.stamp - right.stamp);
+    }
+}
