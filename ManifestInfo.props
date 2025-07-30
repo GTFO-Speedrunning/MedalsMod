@@ -3,8 +3,8 @@
         <TSName>MedalsMod</TSName>
         <TSAuthor>GTFOSpeedrunning</TSAuthor>
         <TSVersion>1.0.0</TSVersion> <!-- TSVersion empty = GitInfo used instead (if available; check nuget) -->
-        <TSWebsite>https://github.com/GTFO-Speedrunning</TSWebsite>
-        <TSDescription>Adding medals to GTFO for each level.</TSDescription>
+        <TSWebsite>https://github.com/GTFO-Speedrunning/MedalsMod</TSWebsite>
+        <TSDescription>Makes speedrunning more accessible by giving players times to aim for.</TSDescription>
     </PropertyGroup>
     <ItemGroup>
         <!-- Add the Dependency strings here, one for each dependency -->
