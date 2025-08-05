@@ -207,15 +207,23 @@ internal sealed class MedalEndScreenDisplay
         
         var session = TimeCollector.LastCompletedSession;
 
-        if (session.FinalTime < time)
+        if (time == null || session.FinalTime < time)
         {
             pbTime = session.FinalTime.ToString();
             pbMedal = TimeCollector.GetMedalForRun(session);
 
-            var difference = time.TotalSeconds - session.FinalTime.TotalSeconds;
-            
             _pbDisplay.SetMedalIcon(pbMedal);
-            _pbDisplay.SetMedalText($"<size=70%>(<color=green>-{difference}s</color>)</size> {MedalsLocalization.Get(MedalsLocalization.Constants.KEY_BEST_TIME)}");
+            
+            if (time != null)
+            {
+                var difference = time.TotalSeconds - session.FinalTime.TotalSeconds;
+                _pbDisplay.SetMedalText($"<size=70%>(<color=green>-{difference}s</color>)</size> {MedalsLocalization.Get(MedalsLocalization.Constants.KEY_BEST_TIME)}");
+            }
+            else
+            {
+                _pbDisplay.SetMedalText($"{MedalsLocalization.Get(MedalsLocalization.Constants.KEY_BEST_TIME)}");
+            }
+            
             _pbDisplay.SetTimeText($"{pbTime}");
         
             CoroutineManager.BlinkIn(_pbDisplay.gameObject);
