@@ -14,6 +14,9 @@ internal static class Utils
     
     public static string GetLevelName(ExpeditionInTierData expeditionInTierData, int expeditionIndex)
     {
+        if (expeditionInTierData == null)
+            return null;
+        
         expeditionIndex += 1;
         var descriptive = expeditionInTierData.Descriptive;
         return $"{descriptive.Prefix}{(descriptive.SkipExpNumberInName ? string.Empty : expeditionIndex)}";

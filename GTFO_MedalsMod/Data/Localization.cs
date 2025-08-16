@@ -114,10 +114,13 @@ internal class LocalizationData
         return _genericTranslations.GetValueOrDefault(key);
     }
 
-    public bool HasHints(string levelName) => _hintTranslation.TryGetValue(levelName, out var hints) && hints.HasAnyHints;
+    public bool HasHints(string levelName) =>  !string.IsNullOrWhiteSpace(levelName) && _hintTranslation.TryGetValue(levelName, out var hints) && (hints?.HasAnyHints ?? false);
     
     public string GetHint(string levelName, Medal medal)
     {
+        if (string.IsNullOrWhiteSpace(levelName))
+            return null;
+        
         if (!_hintTranslation.TryGetValue(levelName, out var hint))
         {
             return null;
