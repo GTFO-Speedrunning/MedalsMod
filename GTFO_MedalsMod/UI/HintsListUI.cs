@@ -40,7 +40,7 @@ internal sealed class HintsListUI
                 SpriteLargeSize = Vector2.one * 3
             };
 
-            foreach (var expedition in allLevels.Where(exp => exp.Tier == tier))
+            foreach (var expedition in allLevels.Where(exp => exp.Tier == tier).OrderBy(LevelOrder))
             {
                 var sprite = MedalImages.NoMedal;
 
@@ -72,6 +72,18 @@ internal sealed class HintsListUI
             
             _menu.AddHeader(header);
         }
+    }
+
+    private string LevelOrder(Utils.ExpeditionInTierDataWrapped exp)
+    {
+        var name = exp.GetName();
+        
+        if (name == "T")
+        {
+            return "___";
+        }
+
+        return name;
     }
 
     private static string UpperTextSetter(ISelectionPopupItem item, string suptitle)
