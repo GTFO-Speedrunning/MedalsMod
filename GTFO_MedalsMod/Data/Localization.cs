@@ -85,11 +85,11 @@ internal static partial class MedalsLocalization
                 var json = File.ReadAllText(filePath);
                 _languages.Add(language, JsonSerializer.Deserialize<LocalizationData>(json));
             }
-            catch (Exception ex) {
+            catch (Exception)
+            {
                 Plugin.L.LogError($"Language localization for MedalsMod not found: {language}");
             }
         }
-        
     }
     
     public static void SetLanguage(Language language)

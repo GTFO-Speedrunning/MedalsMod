@@ -136,7 +136,7 @@ internal static class SavedMedals
         }
         catch (Exception ex)
         {
-            Plugin.L.LogError($"Failed to save medals to {SavePath}");
+            Plugin.L.LogError($"Failed to save medals to {SavePath} ({ex.GetType().FullName}: {ex.Message})");
         }
     }
 }
