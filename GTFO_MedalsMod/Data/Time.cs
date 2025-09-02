@@ -1,9 +1,34 @@
 ﻿using System;
+using System.Globalization;
+using System.Text.Json;
 using System.Text.Json.Serialization;
 
 namespace MedalsMod.Data;
 
 
+internal class TimeJsonConverter : JsonConverter<Time>
+{
+    public override Time Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)
+    {
+        if (reader.TokenType != JsonTokenType.String)
+        {
+            throw new JsonException("Expected string for Time value.");
+        }
+
+        var str = reader.GetString();
+        if (Time.TryParse(str!, out var parsed))
+            return parsed;
+
+        throw new JsonException($"Invalid time format: {str}");
+    }
+
+    public override void Write(Utf8JsonWriter writer, Time value, JsonSerializerOptions options)
+    {
+        writer.WriteStringValue(value.GetStringWithMilliseconds());
+    }
+}
+
+[JsonConverter(typeof(TimeJsonConverter))]
 internal record Time
 {
     internal static Time Zero => new Time();
@@ -47,6 +72,18 @@ internal record Time
     public string GetString()
     {
         return ToString();
+    }
+
+    public static bool TryParse(string s, out Time time)
+    {
+        time = Zero;
+        if (TimeSpan.TryParseExact(s, @"m\:ss\.fff", CultureInfo.InvariantCulture, out var ts) ||
+            TimeSpan.TryParseExact(s, @"mm\:ss\.fff", CultureInfo.InvariantCulture, out ts))
+        {
+            time = new Time((ulong)ts.TotalMilliseconds);
+            return true;
+        }
+        return false;
     }
 
     public override string ToString()
