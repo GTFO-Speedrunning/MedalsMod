@@ -32,6 +32,29 @@ A custom website to compete in a more casual manner is planned for the future.
 > **This is currently still in development and should be ready in the near future.**  
 > This will also be completely opt-in, no data is going to be sent by default!
 
+
+## How to set medal times if you have prior runs.
+
+If you know you've completed levels in a set amount of time you can manually add them to the mod by editing a text file which contains your saved times.
+
+The mod saves all your times in a file located at `%appdata%\GTFOMedalsMod\medals.json`. Beware this file and folder may not be created if you haven't yet completed a run with MedalsMod active which means you have to manually create it.
+
+The file structure is a json and has this structure: 
+
+```json
+{
+    "R1A1": "02:36.497",
+    "R1B1": "03:18.145",
+    "R1B2": "05:57.407"
+}
+```
+
+To add times, simply add another entry with the level name and time as shown. The time is `minutes:seconds.milliseconds`. If you don't know milliseconds simply put `000` instead.
+
+
+> [!NOTE]  
+> **The level "Tutorial"/"Training" is saved as "T" so `"T": "04:05.931"` is correct**
+
 # Credits:
 
 ### Mod coding:
