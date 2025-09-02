@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Globalization;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
@@ -77,13 +76,29 @@ internal record Time
     public static bool TryParse(string s, out Time time)
     {
         time = Zero;
-        if (TimeSpan.TryParseExact(s, @"m\:ss\.fff", CultureInfo.InvariantCulture, out var ts) ||
-            TimeSpan.TryParseExact(s, @"mm\:ss\.fff", CultureInfo.InvariantCulture, out ts))
-        {
-            time = new Time((ulong)ts.TotalMilliseconds);
-            return true;
-        }
-        return false;
+
+        // Expect format "M:SS.mmm" or "MM:SS.mmm" where M can be > 59
+        var parts = s.Split(':');
+        if (parts.Length != 2)
+            return false;
+
+        if (!int.TryParse(parts[0], out var minutes))
+            return false;
+
+        // second+millis part "SS.mmm"
+        var secParts = parts[1].Split('.');
+        if (secParts.Length != 2)
+            return false;
+
+        if (!int.TryParse(secParts[0], out var seconds) || seconds < 0 || seconds > 59)
+            return false;
+
+        if (!int.TryParse(secParts[1], out var millis) || millis < 0 || millis > 999)
+            return false;
+
+        var totalMs = (minutes * 60_000L) + (seconds * 1000L) + millis;
+        time = new Time((ulong)totalMs);
+        return true;
     }
 
     public override string ToString()
