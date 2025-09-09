@@ -29,9 +29,9 @@ internal static class TimeCollector
         return LastCompletedSession;
     }
 
-    public static void SetInvalid()
+    public static void SetInvalid(string reason)
     {
-        _currentSession?.SetInvalid();
+        _currentSession?.SetInvalid(reason);
     }
 
     public static void OnCheckpointReloaded()

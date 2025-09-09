@@ -95,7 +95,7 @@ internal class GameStatePatch
             case eGameEvent.gs_ExpeditionFail:
             case eGameEvent.gs_ExpeditionAbort:
             case eGameEvent.game_quit:
-                TimeCollector.SetInvalid();
+                TimeCollector.SetInvalid("Game is quitting.");
                 break;
             // case eGameEvent.player_chat_message_sent:
             case eGameEvent.gs_ExpeditionSuccess:
