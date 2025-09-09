@@ -20,6 +20,7 @@ namespace MedalsMod;
 
 [BepInPlugin(GUID, MOD_NAME, VERSION)]
 [BepInDependency("dev.gtfomodding.gtfo-api")]
+[BepInDependency(MTFO_GUID, BepInDependency.DependencyFlags.SoftDependency)]
 internal sealed class Plugin : BasePlugin
 {
     private const string MTFO_GUID = "com.dak.MTFO";

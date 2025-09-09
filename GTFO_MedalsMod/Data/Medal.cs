@@ -131,16 +131,56 @@ internal static class MedalRegistry
 internal static class MedalDataLoader
 {
     internal const string KEY_ZERO = "_ZERO";
+
+    private static string _medalTimesFilePath;
+    private static string MedalTimesFilePath
+    {
+        get
+        {
+            if (_medalTimesFilePath != null)
+                return _medalTimesFilePath;
+
+            if (Plugin.IsMTFOLoaded)
+            {
+                _medalTimesFilePath = Path.Combine(
+                    BepInEx.Paths.ConfigPath,
+                    "MedalsMod",
+                    "MedalTargetTimes.json"
+                );
+
+                Directory.CreateDirectory(Path.GetDirectoryName(_medalTimesFilePath)!);
+                
+                if (!File.Exists(_medalTimesFilePath))
+                {
+                    var template = new Dictionary<string, string>
+                    {
+                        ["LevelName"] = "3:00 5:00 7:00 10:00"
+                    };
+                    File.WriteAllText(_medalTimesFilePath, JsonSerializer.Serialize(template));
+                }
+
+                return _medalTimesFilePath;
+            }
+            
+            _medalTimesFilePath = Path.Combine(
+                Path.GetDirectoryName(System.Reflection.Assembly.GetExecutingAssembly().Location)!,
+                "Resources/",
+                "Medals.json"
+            );
+            
+            return _medalTimesFilePath;
+        }
+    }
     
     internal static Dictionary<string, MedalTimes> LoadMedalTimesFromJson()
     {
         var result = new Dictionary<string, MedalTimes>();
 
-        var filePath = Path.GetDirectoryName(System.Reflection.Assembly.GetExecutingAssembly().Location) + "/Resources/Medals.json";
+        var filePath = MedalTimesFilePath;
 
         if (!File.Exists(filePath))
         {
-            UnityEngine.Debug.LogWarning($"Medal times JSON file not found: {filePath}");
+            Plugin.L.LogWarning($"Medal times JSON file not found: {filePath}");
             return result;
         }
 

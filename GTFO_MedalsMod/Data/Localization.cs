@@ -90,6 +90,34 @@ internal static partial class MedalsLocalization
                 Plugin.L.LogError($"Language localization for MedalsMod not found: {language}");
             }
         }
+
+        if (!Plugin.IsMTFOLoaded)
+            return;
+
+        var hintOverrideBasePath = Path.Combine(
+            BepInEx.Paths.ConfigPath,
+            "MedalsMod/",
+            "Hints/"
+        );
+        
+        Directory.CreateDirectory(hintOverrideBasePath);
+        
+        foreach (var language in Enum.GetValues<Language>())
+        {
+            var filePath = Path.Combine(hintOverrideBasePath, $"{language}.json");
+
+            try
+            {
+                var json = File.ReadAllText(filePath);
+                var hintsData = JsonSerializer.Deserialize<Dictionary<string, HintLocalizationData>>(json);
+                _languages[language]._hintTranslation = hintsData;
+            }
+            catch (Exception)
+            {
+                Plugin.L.LogWarning($"Override hint localization for (Modded) MedalsMod not found: {language}");
+                _languages[language]._hintTranslation = new();
+            }
+        }
     }
     
     public static void SetLanguage(Language language)

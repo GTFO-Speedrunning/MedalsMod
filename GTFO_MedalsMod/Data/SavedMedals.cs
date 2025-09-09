@@ -14,11 +14,37 @@ internal static class SavedMedals
 {
     private static Dictionary<string, Time> medalsObtained = new();
 
-    private static readonly string SavePath = Path.Combine(
-        Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
-        "GTFOMedalsMod",
-        "medals.json"
-    );
+    private const string SAVED_MEDALS_FILE_NAME = "medals.json";
+    
+    private static string _savePath;
+    private static string SavePath
+    {
+        get
+        {
+            if (_savePath != null)
+                return _savePath;
+
+            if (Plugin.IsMTFOLoaded)
+            {
+                _savePath = Path.Combine(
+                    BepInEx.Paths.BepInExRootPath,
+                    "LocalProgression",
+                    "MedalsMod",
+                    SAVED_MEDALS_FILE_NAME
+                );
+                
+                return _savePath;
+            }
+            
+            _savePath = Path.Combine(
+                Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
+                "GTFOMedalsMod",
+                SAVED_MEDALS_FILE_NAME
+            );
+            
+            return _savePath;
+        }
+    }
 
     /// <summary>
     /// Add a single run to the stored runs. Automatically saves the best time
