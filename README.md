@@ -52,9 +52,49 @@ The file structure is a json and has this structure:
 
 To add times, simply add another entry with the level name and time as shown. The time is `minutes:seconds.milliseconds`. If you don't know milliseconds simply put `000` instead.
 
-
 > [!NOTE]  
 > **The level "Tutorial"/"Training" is saved as "T" so `"T": "04:05.931"` is correct**
+
+## Modded Rundown Support
+
+Modded rundown developers are able to specify their own medal times and hints.  
+The file `BepInEx/config/MedalsMod/MedalTargetTimes.json` is used to set the target times for the different medals.  
+It consists of the levels name as the key, followed by the medal times (`Minutes:Seconds`) in descending order separated by a space; `Champion`, `Gold`, `Silver` and `Bronze`.  
+(Minutes may be higher than 60 for longer levels)
+```json
+{
+  "LevelName": "04:07 04:09 04:15 05:00"
+}
+```
+
+### Hints
+
+Additionally, you're able to set custom hints:  
+Custom hints are stored in one file per language (`BepInEx/config/MedalsMod/Hints/English.json`), with each level holding one hint per medal:  
+(Leave a hint set to `null` for it to stay empty in the UI)
+
+```json
+{
+  "LevelName": {
+    "Champion": "Jump through the window past the 2nd checkpoint (and either crouch or wiggle to get past)",
+    "Gold": "Only kill enemies in your way until the second checkpoint door and deal with the rest there (try to kill 2 enemies)",
+    "Silver": "Grab the ammo or tool refill after triggering the \"waiting audio\" for the alarm",
+    "Bronze": null
+  }
+}
+```
+
+> [!NOTE]  
+> Make sure to at least have the `English` hints set up, as those will be used as fallback if another language is selected but has not yet been translated to.
+
+
+### Modded Saved Medals
+
+For modded rundowns, your medal times are recorded ***inside the profile folder*** that you're using.  
+
+> [!WARNING]  
+> **Deleting a (modded rundown) profile is also going to delete your achieved medals!**  
+> (This only applies if `MTFO` is installed in this profile!)
 
 # Credits:
 
