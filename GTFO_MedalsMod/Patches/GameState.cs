@@ -103,7 +103,6 @@ internal class GameStatePatch
                 break;
             case eGameEvent.checkpoint_reload:
                 TimeCollector.OnCheckpointReloaded();
-                TimeCollector.SetInvalid();
                 break;
             default:
                 break;

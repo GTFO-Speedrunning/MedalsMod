@@ -1,4 +1,6 @@
 using System;
+using BoosterImplants;
+using Player;
 using SNetwork;
 
 namespace MedalsMod.Data;
@@ -13,7 +15,28 @@ internal class TimedSession
     public Time FinalTime { get; private set; }
 
     public bool IsFinished => FinalTime != null;
-    public bool IsValid => !CheckpointUsed && LocalStartTime < LocalEndTime && _isRunValidExtra && WasMasterConsistent;
+    public bool IsValid => (Plugin.Config.AllowCheckpointUsage || !CheckpointUsed)
+                           && (Plugin.Config.AllowBoosterUsage || NoBoostersActive())
+                           && LocalStartTime < LocalEndTime
+                           && _isRunValidExtra
+                           && WasMasterConsistent;
+
+    private bool NoBoostersActive()
+    {
+        var players = SNet.Lobby?.Players;
+
+        if (players == null)
+            return true;
+
+        foreach (var player in players)
+        {
+            if (BoosterImplantManager.HasAnyBoosters(player))
+                return false;
+        }
+
+        return true;
+    }
+
     private bool _isRunValidExtra = true;
     public bool CheckpointUsed => CheckpointUsageCount > 0;
     public int CheckpointUsageCount { get; private set; }

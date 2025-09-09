@@ -1,6 +1,9 @@
-﻿using System.Diagnostics;
+﻿using System;
+using System.Diagnostics;
+using System.IO;
 using System.Linq;
 using System.Reflection;
+using System.Text.Json;
 using BepInEx;
 using BepInEx.Logging;
 using BepInEx.Unity.IL2CPP;
@@ -38,17 +41,50 @@ internal sealed class Plugin : BasePlugin
     internal static bool IsArchiveLoaded => BepInEx.Unity.IL2CPP.IL2CPPChainloader.Instance.Plugins.Any(kvp => kvp.Key == ARCHIVE_GUID);
     internal static bool IsCConsoleLoaded => BepInEx.Unity.IL2CPP.IL2CPPChainloader.Instance.Plugins.Any(kvp => kvp.Key == CCONSOLE_GUID);
 
+    internal new static Config Config { get; private set; } = new();
+    
     public override void Load()
     {
         L = Log;
 
         _harmony.PatchAll(Assembly.GetExecutingAssembly());
 
+        if (IsMTFOLoaded)
+        {
+            LoadModdedConfig();
+        }
+        
         MedalsLocalization.Load();
         SavedMedals.Load();
         MedalImages.Load();
         
         L.LogInfo("MedalsMod loaded!");
+    }
+
+    private static void LoadModdedConfig()
+    {
+        try
+        {
+            var path = Path.Combine(
+                Paths.ConfigPath,
+                "MedalsMod/",
+                "Config.json"
+            );
+
+            Directory.CreateDirectory(Path.GetDirectoryName(path)!);
+
+            if (!File.Exists(path))
+            {
+                File.WriteAllText(path, JsonSerializer.Serialize(new Config()));
+                return;
+            }
+
+            Config = JsonSerializer.Deserialize<Config>(File.ReadAllText(path)!);
+        }
+        catch (Exception ex)
+        {
+            L.LogError($"Failed to load config: {ex}");
+        }
     }
 
     public static void OnLocalizationUpdate(Language language)
