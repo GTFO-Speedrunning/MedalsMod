@@ -8,7 +8,6 @@ This mod adds target times for you to beat, with four different Medals to earn d
 (Medal times are for `Any% - Glitchless`)
 
 It does not change the game in any way besides adding UI.  
-**The mod is _currently_ not usable for runs submitted to SRC!**
 
 Make sure to check out the [GTFO Speedrun.com board](https://www.speedrun.com/GTFO).  
 ... and the rules section to precisely see what is needed for a valid submission if you're feeling like competing!  
